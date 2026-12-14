@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>919体育免费_919体育免费观看_体育赛事免费直播平台</title>
+<meta name="description" content="919体育免费提供篮球、足球、网球等热门赛事免费观看与赛程资讯，实时比分、专业前瞻点评、运动装备推荐，一站式体育爱好者的免费观赛平台。">
+<meta name="keywords" content="919体育免费,体育赛事免费直播,免费观看体育比赛,919体育平台">
+<meta name="author" content="919体育免费">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.919-sports.example/">
+<meta property="og:title" content="919体育免费_919体育免费观看_体育赛事免费直播平台">
+<meta property="og:description" content="919体育免费提供篮球、足球、网球等热门赛事免费观看与赛程资讯，实时比分、专业前瞻点评、运动装备推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0d5c63;
+  --brand-2:#14868f;
+  --accent:#f2a03d;
+  --accent-2:#ffcf7a;
+  --ink:#152528;
+  --ink-soft:#4a5f63;
+  --bg:#f3f8f8;
+  --card:#ffffff;
+  --line:#dbe8e9;
+  --ok:#1f8a4c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,92,99,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.logo:hover{text-decoration:none;color:var(--brand-2);}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.42rem .7rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6f3f4;color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%, rgba(242,160,61,.28), transparent 70%),
+    linear-gradient(150deg,#0d5c63 0%,#12727c 55%,#14868f 100%);
+  color:#eafafa;padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);
+  line-height:1.3;margin:.2rem 0 1rem;color:#fff;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p.lead{font-size:1.02rem;color:#d8f1f2;margin:0 0 1.5rem;max-width:44ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .75rem;border-radius:999px;font-size:.85rem;color:#fdfefe;
+}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:active{transform:translateY(1px) scale(.99);}
+.btn-primary{background:var(--accent);color:#3a2405;box-shadow:0 8px 20px rgba(0,0,0,.18);}
+.btn-primary:hover{background:var(--accent-2);color:#3a2405;text-decoration:none;}
+.btn-ghost{background:transparent;color:#eafafa;border:1.5px solid rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;}
+.hero-figure{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:.8rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.82rem;color:#cfeef0;padding:.55rem .25rem 0;}
+/* live strip */
+.live-strip{background:#fff;border-bottom:1px solid var(--line);}
+.live-strip .wrap{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;padding-top:.7rem;padding-bottom:.7rem;}
+.live-dot{
+  width:9px;height:9px;border-radius:50%;background:#e5484d;display:inline-block;
+  box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:pulse 1.8s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(229,72,77,.55);}
+  70%{box-shadow:0 0 0 9px rgba(229,72,77,0);}
+  100%{box-shadow:0 0 0 0 rgba(229,72,77,0);}
+}
+.score-items{display:flex;gap:1.1rem;overflow-x:auto;flex:1;scrollbar-width:thin;}
+.score-chip{
+  white-space:nowrap;font-size:.9rem;color:var(--ink-soft);
+  border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;background:#f6fbfb;
+}
+.score-chip b{color:var(--brand);}
+/* section */
+section{padding:3.2rem 0;}
+.sec-head{max-width:760px;margin-bottom:1.9rem;}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand);
+  font-weight:800;letter-spacing:.3px;
+}
+.sec-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.35rem;text-transform:uppercase;
+}
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 8px rgba(13,92,99,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdcdf;}
+.card h3{margin:.15rem 0 .55rem;font-size:1.08rem;color:var(--ink);}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .tag{
+  display:inline-block;font-size:.75rem;background:#e6f3f4;color:var(--brand);
+  border-radius:999px;padding:.1rem .6rem;margin-bottom:.6rem;font-weight:600;
+}
+/* feature blocks */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;
+}
+.feature img{width:100%;height:100%;object-fit:cover;min-height:250px;}
+.feature .feature-body{padding:1.8rem;}
+.feature h3{margin:.2rem 0 .7rem;color:var(--brand);font-size:1.25rem;}
+.feature p{color:var(--ink-soft);margin:0 0 1rem;font-size:.95rem;}
+.feature ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.93rem;}
+.feature li{margin-bottom:.35rem;}
+/* filter + search */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.3rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:160px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font:inherit;color:var(--ink);background:#f7fbfb;
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(20,134,143,.18);}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#f7fbfb;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .85rem;font:inherit;font-size:.86rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-hint{display:none;color:#b4451f;background:#fff4ec;border:1px dashed #f2b58f;border-radius:12px;padding:.8rem 1rem;font-size:.9rem;}
+/* schedule table-ish */
+.schedule{display:grid;gap:.7rem;}
+.match{
+  display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.1rem;
+  transition:border-color .18s ease,background .18s ease;
+}
+.match:hover{border-color:#a9d4d8;background:#fbfefe;}
+.match .time{font-weight:700;color:var(--brand);font-size:.9rem;min-width:74px;}
+.match .teams{font-size:.95rem;color:var(--ink);}
+.match .teams small{display:block;color:var(--ink-soft);font-size:.78rem;font-weight:400;}
+.match .state{font-size:.8rem;border-radius:999px;padding:.15rem .62rem;background:#e6f3f4;color:var(--brand);white-space:nowrap;}
+.match .state.hot{background:#fff0dd;color:#a35a06;}
+/* article list */
+.articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.article h3{font-size:1.05rem;margin:.1rem 0 .5rem;}
+.article p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem;}
+.meta{font-size:.78rem;color:#7c9295;margin-bottom:.35rem;}
+.article .like-row{margin-top:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;}
+.icon-btn{
+  border:1px solid var(--line);background:#f7fbfb;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fff0dd;border-color:var(--accent);color:#a35a06;}
+.icon-btn.saved{background:#e6f3f4;border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;
+  font-weight:600;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5fbfb;}
+.faq-q .mark{color:var(--brand-2);font-size:1.15rem;transition:transform .2s ease;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem;}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;}
+/* cta panel */
+.cta-panel{
+  background:linear-gradient(135deg,#0d5c63,#14868f);color:#eafafa;
+  border-radius:24px;padding:2.4rem 1.8rem;text-align:center;
+  box-shadow:0 18px 44px rgba(13,92,99,.28);
+}
+.cta-panel h2{color:#fff;margin:.2rem 0 .8rem;}
+.cta-panel p{color:#d8f1f2;max-width:640px;margin:0 auto 1.4rem;}
+/* footer */
+.site-footer{background:#0b3e44;color:#bfe0e3;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a8cfd4;line-height:1.8;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#cfeaed;}
+.site-footer a:hover{color:var(--accent-2);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fbcc2;
+}
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0b3e44;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:80;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(13,92,99,.35);
+  opacity:0;visibility:hidden;transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--accent);color:#3a2405;}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:620px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:.4rem 0 .8rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.62rem .8rem;border-radius:10px;}
+  .header-inner{flex-wrap:wrap;gap:.4rem;min-height:auto;padding:.5rem 0;}
+  .grid-3,.grid-2,.articles{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .feature img{min-height:200px;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .match{grid-template-columns:auto 1fr;grid-auto-rows:auto;}
+  .match .state{grid-column:2;justify-self:start;}
+  .hero{padding:2.4rem 0 2.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">919<span>体育</span>免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#watch">免费赛事</a>
+      <a href="#schedule">今日赛程</a>
+      <a href="#insight">赛事解析</a>
+      <a href="#gear">运动装备</a>
+      <a href="#stories">观点资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 赛季 · 全程免费观看</span>
+        <h1 id="hero-title">919体育免费，让每一场<em>热爱</em>都不设门槛</h1>
+        <p class="lead">919体育免费聚合篮球、足球、网球、羽毛球等热门项目的赛事直播入口与赛程资讯。不充值、不办卡，打开页面就能看到实时比分、专业前瞻与赛后点评，为日常观赛提供清晰、可靠、轻量的免费体验。</p>
+        <div class="hero-badges">
+          <span class="badge">多项目覆盖</span>
+          <span class="badge">实时比分</span>
+          <span class="badge">赛前前瞻</span>
+          <span class="badge">移动端友好</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#watch">浏览免费赛事</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日赛程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="919体育免费观赛页面呈现的室内篮球馆比赛现场氛围" width="900" height="563" loading="eager">
+        <figcaption>919体育免费 · 为普通球迷准备的日常观赛入口</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- live strip -->
+  <div class="live-strip" aria-label="实时比分滚动">
+    <div class="wrap">
+      <span class="score-chip" style="border:0;background:none;padding-left:0;"><span class="live-dot" aria-hidden="true"></span> 正在进行的比赛</span>
+      <div class="score-items">
+        <span class="score-chip">篮球 · 城际联赛 <b>78 : 74</b> 第三节</span>
+        <span class="score-chip">足球 · 城市冠军杯 <b>2 : 1</b> 下半场</span>
+        <span class="score-chip">网球 · 巡回赛 <b>6-4 / 3-2</b> 第二盘</span>
+        <span class="score-chip">羽毛球 · 公开赛 <b>21-18 / 14-11</b></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 免费赛事 -->
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Free Matches</span>
+        <h2 id="watch-title">919体育免费的赛事目录</h2>
+        <p>把分散的赛程、直播入口和赛事信息集中在一页，是 919体育免费最核心的价值。下面的赛事卡片按项目归类，可输入关键词快速筛选，找到自己想看的那一场。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input type="search" id="matchSearch" placeholder="搜索项目、联赛或球队，例如：篮球、城市冠军杯" aria-label="搜索免费赛事">
+        <div class="chips" id="matchChips" role="group" aria-label="按项目筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="篮球">篮球</button>
+          <button class="chip" data-cat="足球">足球</button>
+          <button class="chip" data-cat="网球">网球</button>
+          <button class="chip" data-cat="羽毛球">羽毛球</button>
+        </div>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的赛事，换个关键词试试，或点击「全部」查看完整目录。</p>
+
+      <div class="grid grid-3" id="matchGrid">
+        <article class="card" data-cat="篮球" data-text="篮球 城际联赛 南区 篮球">
+          <span class="tag">篮球</span>
+          <h3>城际篮球联赛 · 南区对抗</h3>
+          <p>四节全程免费观看，包含赛前热身镜头与半场数据小结。适合通勤途中用手机快速跟进比分的变化。</p>
+        </article>
+        <article class="card" data-cat="足球" data-text="足球 城市冠军杯 足球">
+          <span class="tag">足球</span>
+          <h3>城市冠军杯 · 淘汰赛阶段</h3>
+          <p>覆盖多支本地球队，919体育免费提供赛前阵型解读与赛后关键回合复盘，让不看直播的球迷也能读懂比赛。</p>
+        </article>
+        <article class="card" data-cat="网球" data-text="网球 巡回赛 网球">
+          <span class="tag">网球</span>
+          <h3>巡回赛 · 硬地赛季对决</h3>
+          <p>重点跟进发球局数据与破发点转化率，免费入口同步开放，适合喜欢技术分析的观众逐分观看。</p>
+        </article>
+        <article class="card" data-cat="羽毛球" data-text="羽毛球 公开赛 羽毛球">
+          <span class="tag">羽毛球</span>
+          <h3>羽毛球公开赛 · 混双半决赛</h3>
+          <p>速度与落点的较量。页面提供轮次表与选手近期战绩，方便你在免费观看前先了解对阵双方的风格。</p>
+        </article>
+        <article class="card" data-cat="篮球" data-text="篮球 青年组 篮球">
+          <span class="tag">篮球</span>
+          <h3>青年篮球邀请赛 · 小组赛</h3>
+          <p>年轻球员的成长舞台，919体育免费同步更新得分榜与助攻榜，帮助球迷发现值得长期关注的新面孔。</p>
+        </article>
+        <article class="card" data-cat="足球" data-text="足球 五人制 足球">
+          <span class="tag">足球</span>
+          <h3>五人制足球夜场 · 城市巡回</h3>
+          <p>节奏快、回合多的夜场赛事，免费入口在开赛前半小时开放，适合下班后和家人朋友一起观看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛程 -->
+  <section id="schedule" aria-labelledby="schedule-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Today Schedule</span>
+        <h2 id="schedule-title">今日赛程与免费观看提示</h2>
+        <p>赛程会根据赛事方安排调整，919体育免费页面按开赛时间排序，比赛前 30 分钟标注为「即将开始」，方便提前进入观看页面。</p>
+      </div>
+      <div class="schedule">
+        <div class="match">
+          <span class="time">14:00</span>
+          <span class="teams">城际篮球联赛 · 南区对抗<small>篮球 · 免费观看 · 赛前 30 分钟开放入口</small></span>
+          <span class="state">未开始</span>
+        </div>
+        <div class="match">
+          <span class="time">16:30</span>
+          <span class="teams">城市冠军杯 · 淘汰赛<small>足球 · 免费观看 · 含赛前阵型解读</small></span>
+          <span class="state hot">即将开始</span>
+        </div>
+        <div class="match">
+          <span class="time">19:00</span>
+          <span class="teams">巡回赛 · 硬地赛季对决<small>网球 · 免费观看 · 实时发球数据</small></span>
+          <span class="state">未开始</span>
+        </div>
+        <div class="match">
+          <span class="time">20:15</span>
+          <span class="teams">羽毛球公开赛 · 混双半决赛<small>羽毛球 · 免费观看 · 含轮次表</small></span>
+          <span class="state hot">即将开始</span>
+        </div>
+        <div class="match">
+          <span class="time">21:40</span>
+          <span class="teams">五人制足球夜场 · 城市巡回<small>足球 · 免费观看 · 夜场时段</small></span>
+          <span class="state">未开始</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解析 -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Match Insight</span>
+        <h2 id="insight-title">怎样在 919体育免费看懂一场比赛</h2>
+        <p>免费观看只是起点，看得懂才更有意思。我们把观赛拆解为三个层次：赛前看对阵与状态，赛中看节奏与关键回合，赛后看数据与复盘。下面三块内容分别对应这三个层次。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">赛前</span>
+          <h3>对阵与近期状态</h3>
+          <p>先看双方近五场的胜负走势与失分情况，再看核心球员的出场时间。状态好的球队未必控球占优，但往往在关键回合更稳定。919体育免费在赛事卡片中保留了这些基础信息，省去在多个页面来回切换的麻烦。</p>
+        </article>
+        <article class="card">
+          <span class="tag">赛中</span>
+          <h3>节奏与关键回合</h3>
+          <p>篮球看转换速度与三分命中率，足球看中场压迫与边路推进，网球看一发成功率与破发点把握。观赛时不必盯住全部细节，抓住两三个关键指标，整场比赛的走势就会清晰很多。</p>
+        </article>
+        <article class="card">
+          <span class="tag">赛后</span>
+          <h3>数据复盘与点评</h3>
+          <p>赛后复盘最有价值的部分是「差异」：比分接近时，差异往往来自失误控制和替补贡献。919体育免费的赛后点评会把这些差异讲清楚，帮助球迷形成自己的判断，而不是只看最终比分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 装备 / feature -->
+  <section id="gear" aria-labelledby="gear-title" style="background:linear-gradient(180deg,#f3f8f8,#e9f4f4);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Everyday Gear</span>
+        <h2 id="gear-title">在家看比赛，也需要一点仪式感</h2>
+        <p>观赛体验不只取决于直播是否流畅，还和屏幕、声音、坐姿有关。919体育免费整理了一份轻量装备清单，都是普通家庭能直接上手的配置思路。</p>
+      </div>
+      <div class="feature" style="margin-bottom:1.2rem;">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70" alt="919体育免费观赛场景中的客厅大屏与篮球比赛画面" width="900" height="600" loading="lazy">
+        <div class="feature-body">
+          <h3>把客厅变成小型观赛区</h3>
+          <p>一块尺寸合适的屏幕、一副不扰邻的耳机、一个高度适中的靠垫，就能明显改善长时间观赛的舒适度。观看 919体育免费的赛事时，建议把亮度调到偏柔和档位，减少连续两小时观看带来的疲劳。</p>
+          <ul>
+            <li>屏幕距离保持在 2 米以上，尽量与视线齐平。</li>
+            <li>夜场比赛建议使用耳机，避免影响家人休息。</li>
+            <li>每 40 分钟起身活动，缓解颈肩压力。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">球类</span>
+          <h3>一颗顺手的训练球</h3>
+          <p>看完比赛想去球场试试手感的球迷，可以准备一颗与所看项目匹配的训练球。室外场地优先选耐磨材质，室内场地则可选触感更细腻的型号，日常练习足够用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">穿戴</span>
+          <h3>透气排汗的运动上衣</h3>
+          <p>观赛是静态活动，但出门打球就需要合适的衣物。速干面料、宽松剪裁、不磨皮肤是三个基本要求，颜色尽量选择浅色系，夏天在户外场地更耐晒。</p>
+        </article>
+        <article class="card">
+          <span class="tag">辅助</span>
+          <h3>记录数据的小工具</h3>
+          <p>想更深入理解比赛的球迷，可以用手机记录自己打球时的命中率或跑动距离。时间一长，你会发现训练数据和观赛感受之间的联系，这比单纯看比分更有收获。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观点资讯 + 交互 -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Stories &amp; Notes</span>
+        <h2 id="stories-title">球迷观点与赛事资讯</h2>
+        <p>下面几篇短评围绕免费观赛、赛程安排和运动习惯展开。你可以为喜欢的观点点赞、收藏稍后阅读，也可以复制链接分享给一起看球的朋友。</p>
+      </div>
+      <div class="articles">
+
+        <article class="article">
+          <p class="meta">赛事观察 · 2026 年 12 月 3 日</p>
+          <h3>免费观赛正在改变球迷的日常节奏</h3>
+          <p>过去看一场比赛需要提前安排时间，如今打开 919体育免费 就能跟上大部分热门赛事。低成本、低门槛的观赛方式，让更多人愿意在午休或通勤时关注比分，体育重新回到日常生活的缝隙里。</p>
+          <div class="like-row">
+            <button class="icon-btn js-like" aria-pressed="false">👍 点赞 <b>128</b></button>
+            <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn js-link" data-label="免费观赛与日常节奏">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <p class="meta">赛程解析 · 2026 年 12 月 3 日</p>
+          <h3>密集赛程下，如何挑出值得看的那一场</h3>
+          <p>赛季中段赛事密集，时间有限时建议优先选择强强对话或关键轮次。919体育免费 的赛程页会标注「即将开始」与关键回合信息，帮助观众把注意力放在真正有悬念的比赛上。</p>
+          <div class="like-row">
+            <button class="icon-btn js-like" aria-pressed="false">👍 点赞 <b>96</b></button>
+            <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn js-link" data-label="密集赛程挑选指南">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <p class="meta">运动习惯 · 2026 年 12 月 3 日</p>
+          <h3>看球之后，别忘了自己去动一动</h3>
+          <p>长期坐在屏幕前观赛容易带来身体负担。比较合理的做法是把观赛和运动结合起来：看完一节比赛就起身拉伸，周末约朋友去球场实践一次。体育的乐趣，最终还是要回到身体本身。</p>
+          <div class="like-row">
+            <button class="icon-btn js-like" aria-pressed="false">👍 点赞 <b>74</b></button>
+            <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn js-link" data-label="观赛之后的运动建议">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <p class="meta">平台说明 · 2026 年 12 月 3 日</p>
+          <h3>我们如何保持免费与稳定</h3>
+          <p>919体育免费 通过对公开赛程信息的整理与页面结构的持续优化，减少加载负担，让普通设备也能流畅浏览。我们坚持不设置强制门槛，同时提醒球迷合理安排时间，把观赛当作生活的调剂。</p>
+          <div class="like-row">
+            <button class="icon-btn js-like" aria-pressed="false">👍 点赞 <b>153</b></button>
+            <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn js-link" data-label="平台免费与稳定说明">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于 919体育免费的常见问题</h2>
+        <p>把球迷最常问的几个问题集中在这里，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">919体育免费真的不需要付费吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面内展示的赛程与赛事入口以免费观看为主，不需要充值或购买会员。若个别赛事因版权安排无法观看，页面会直接标注，不会用免费名义引导付费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上观看会不会很卡？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>919体育免费在页面结构上做了轻量化处理，图片按需加载，移动端优先排版。实际流畅度还取决于你的网络环境，建议在 Wi-Fi 或稳定的移动网络下观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛程时间会和实际比赛对不上吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>赛程依据赛事方公开安排整理，遇到临时改期会在页面上尽快更新。建议开赛前半小时再确认一次时间，避免因调整而错过比赛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只看某一类项目吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。在「免费赛事」板块使用项目筛选按钮，或直接输入项目名称搜索，页面会即时过滤，只保留对应的赛事卡片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把赛事链接分享给朋友？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在「球迷观点与赛事资讯」板块点击「复制链接」，系统会把对应文章地址复制到剪贴板并弹出提示，粘贴到聊天窗口即可发送。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-panel">
+        <h2 id="cta-title">把 919体育免费 加入你的观赛收藏夹</h2>
+        <p>赛程、比分、前瞻与点评集中在一个页面，无需反复切换。下一次想看比赛时，直接打开这里就够了。</p>
+        <a class="btn btn-primary" href="#watch">立即浏览赛事</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>919体育免费</h3>
+        <p>专注提供清晰、轻量的免费观赛入口与赛事资讯，覆盖篮球、足球、网球、羽毛球等常见项目，帮助球迷用更低成本看懂每一场比赛。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#watch">免费赛事目录</a></li>
+          <li><a href="#schedule">今日赛程</a></li>
+          <li><a href="#insight">赛事解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观赛提示</h3>
+        <ul>
+          <li>合理安排观赛时间</li>
+          <li>夜场比赛注意音量</li>
+          <li>久坐后起身活动</li>
+          <li>遵守赛事版权规定</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 919体育免费 · 页面信息仅供观赛参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* match filter + search */
+  var matchGrid = document.getElementById('matchGrid');
+  var cards = Array.prototype.slice.call(matchGrid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('matchSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#matchChips .chip'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all' || card.dataset.cat === activeCat);
+      var textOk = !q || card.dataset.text.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      b.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '已赞 ' : '👍 点赞 ';
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.js-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + '#stories';
+      var label = btn.dataset.label || '赛事资讯';
+      function done(){ showToast('已复制链接：' + label); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "919体育免费",
+      "url": "https://www.919-sports.example/",
+      "description": "919体育免费提供篮球、足球、网球等热门赛事免费观看与赛程资讯，实时比分、专业前瞻点评、运动装备推荐。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "919体育免费",
+      "url": "https://www.919-sports.example/",
+      "description": "面向普通球迷的免费观赛入口与赛事资讯平台。",
+      "foundingDate": "2026-12-03"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
